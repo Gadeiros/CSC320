@@ -1,7 +1,10 @@
-package CSC320.Restaurant_address_project;
-
 public class Restaurant_address {
     public static void main(String[] args) {
+        final String name = "Bonny and Read Seafood";
+        final String address = "101 N Tejon St Ste 102";
+        final String city = "Colorado Springs";
+        final String state = "CO";
+        final String zip = "80903";
 
     }
 }
