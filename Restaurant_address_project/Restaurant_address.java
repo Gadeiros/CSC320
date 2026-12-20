@@ -6,6 +6,11 @@ public class Restaurant_address {
         final String state = "CO";
         final String zip = "80903";
 
+        System.out.println("Restaurant name and address:");
+        System.out.println();
+        System.out.println(name);
+        System.out.println(address);
+        System.out.println(city + ", " + state + " " + zip);
     }
 }
 
