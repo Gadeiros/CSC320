@@ -7,7 +7,7 @@ start
 		string ZIP = "80903"
 	output "Restaurant name and address:"
 	output ""
-output NAME
+    output NAME
 	output STREET
 	output CITY, ", ", STATE, " ", ZIP
 stop
