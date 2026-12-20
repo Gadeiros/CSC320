@@ -1,0 +1,13 @@
+start
+	Declarations:
+		string NAME = "Bonny and Read Seafood"
+		string STREET = "101 N Tejon St Ste 102"
+		string CITY = "Colorado Springs"
+		string STATE = "CO"
+		string ZIP = "80903"
+	output "Restaurant name and address:"
+	output ""
+output NAME
+	output STREET
+	output CITY, ", ", STATE, " ", ZIP
+stop
